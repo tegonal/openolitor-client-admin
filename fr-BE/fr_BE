@@ -8,10 +8,10 @@ msgstr ""
 "X-Crowdin-Project-ID: 393649\n"
 "X-Crowdin-Language: fr-BE\n"
 "X-Crowdin-File: /[tegonal.openolitor-client-admin] prod/i18n/template.pot\n"
-"X-Crowdin-File-ID: 27\n"
+"X-Crowdin-File-ID: 33\n"
 "Language-Team: French, Belgium\n"
 "Language: fr_BE\n"
-"PO-Revision-Date: 2021-12-08 12:43\n"
+"PO-Revision-Date: 2021-12-08 12:47\n"
 
 #: app/scripts/dashboard/dashboard.html:54
 #: app/scripts/lieferplanungen/detail/lieferanten.html:40
